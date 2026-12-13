@@ -1,0 +1,30 @@
+# Dependencies
+node_modules/
+
+# Build output
+dist/
+dist-ssr/
+*.local
+*.tsbuildinfo
+
+# Environment files and secrets
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+
+# Editor and OS files
+.DS_Store
+.vscode/
+.idea/
+*.log
+coverage/
+.vercel/
+
+# Real participant data and confidential university documents
+participant-data/
+private-docs/
+*.csv
+!src/data/*.csv
+.vercel

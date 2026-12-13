@@ -1,0 +1,93 @@
+{
+  "disclaimer": "Names are not auto-detected. This is a visible, deliberate limitation. These are small synthetic checks, not a validation.",
+  "groups": [
+    {
+      "id": "phone_uk",
+      "label": "UK telephone numbers (spaced & unspaced)",
+      "category": "Telephone — UK",
+      "expectedRule": "PHONE_UK",
+      "cases": [
+        { "id": "uk-1", "label": "UK mobile (spaced)", "sample": "Call me on 07700 900123 tomorrow." },
+        { "id": "uk-2", "label": "UK mobile (no spaces)", "sample": "Call me on 07700900456 tomorrow." },
+        { "id": "uk-3", "label": "UK +44 mobile (spaced)", "sample": "Reach me at +44 7700 900789." },
+        { "id": "uk-4", "label": "UK 020 landline (spaced)", "sample": "Office line is 020 7946 0000." },
+        { "id": "uk-5", "label": "UK 020 landline (no spaces)", "sample": "Office line is 02079460111." }
+      ]
+    },
+    {
+      "id": "phone_np",
+      "label": "Nepali telephone numbers (+977, spaced & unspaced)",
+      "category": "Telephone — Nepal (+977)",
+      "expectedRule": "PHONE_INTL",
+      "cases": [
+        { "id": "np-1", "label": "Nepal mobile (spaced)", "sample": "Contact +977 9841000001 for details." },
+        { "id": "np-2", "label": "Nepal mobile (no spaces)", "sample": "Contact +9779841000002 for details." },
+        { "id": "np-3", "label": "Nepal mobile (hyphenated)", "sample": "Number is +977-980-123-4567." },
+        { "id": "np-4", "label": "Nepal Kathmandu landline", "sample": "Desk phone +977 1 4412345." }
+      ]
+    },
+    {
+      "id": "phone_in",
+      "label": "Indian telephone numbers (+91, spaced & unspaced)",
+      "category": "Telephone — India (+91)",
+      "expectedRule": "PHONE_INTL",
+      "cases": [
+        { "id": "in-1", "label": "India mobile (spaced)", "sample": "Call +91 98765 43210 anytime." },
+        { "id": "in-2", "label": "India mobile (no spaces)", "sample": "Call +919876543211 anytime." },
+        { "id": "in-3", "label": "India mobile (hyphenated)", "sample": "Reach +91-98111-22334 please." },
+        { "id": "in-4", "label": "India +91 grouped", "sample": "Phone: +91 99001 12233." }
+      ]
+    },
+    {
+      "id": "phone_us",
+      "label": "US telephone numbers (+1, spaced & unspaced)",
+      "category": "Telephone — US (+1)",
+      "expectedRule": "PHONE_INTL",
+      "cases": [
+        { "id": "us-1", "label": "US +1 with parentheses", "sample": "Ring +1 (415) 555-0192 today." },
+        { "id": "us-2", "label": "US +1 spaced", "sample": "Ring +1 415 555 0193 today." },
+        { "id": "us-3", "label": "US +1 no spaces", "sample": "Ring +14155550194 today." },
+        { "id": "us-4", "label": "US +1 hyphenated", "sample": "Ring +1-212-555-0147 today." }
+      ]
+    },
+    {
+      "id": "postcode_uk",
+      "label": "UK postcodes (spaced & unspaced)",
+      "category": "Location — UK Postcode",
+      "expectedRule": "POSTCODE_UK",
+      "cases": [
+        { "id": "pc-1", "label": "London W5 (spaced)", "sample": "Campus postcode is W5 5RF." },
+        { "id": "pc-2", "label": "London SW1A (spaced)", "sample": "Deliver to SW1A 1AA please." },
+        { "id": "pc-3", "label": "London EC1A (no space)", "sample": "Office is at EC1A1BB." },
+        { "id": "pc-4", "label": "Manchester M1 (spaced)", "sample": "Address M1 1AE." }
+      ]
+    },
+    {
+      "id": "identifiers",
+      "label": "Identifier formats (NI, DOB, Email, Card, Credential)",
+      "category": "Identifiers & Financial",
+      "expectedRule": "MULTI",
+      "cases": [
+        { "id": "id-1", "label": "Synthetic NI number (spaced)", "sample": "NI number is QQ 12 34 56 C.", "expectedRule": "NI_NUMBER" },
+        { "id": "id-2", "label": "Synthetic NI number (no spaces)", "sample": "NI number is AA123456B.", "expectedRule": "NI_NUMBER" },
+        { "id": "id-3", "label": "Date of birth", "sample": "Candidate date of birth 14/03/1992.", "expectedRule": "DOB" },
+        { "id": "id-4", "label": "Synthetic Luhn card", "sample": "Card 4111 1111 1111 1111 was charged.", "expectedRule": "CARD" },
+        { "id": "id-5", "label": "Synthetic API credential", "sample": "Use API_KEY=test_9f8e7d6c5b4a for demo.", "expectedRule": "CREDENTIAL" },
+        { "id": "id-6", "label": "Synthetic email", "sample": "Email alex.taylor@example.org.", "expectedRule": "EMAIL" }
+      ]
+    },
+    {
+      "id": "names",
+      "label": "Personal names across naming conventions",
+      "category": "Personal Names (Deliberate Auto-Detection Exclusion)",
+      "expectedRule": "USER_TERM",
+      "cases": [
+        { "id": "nm-1", "label": "Given name + family name", "sample": "Please write to Jordan Ellis about the draft.", "term": "Jordan Ellis" },
+        { "id": "nm-2", "label": "Family name + given name", "sample": "Record belongs to Chen Wei Ming.", "term": "Chen Wei Ming" },
+        { "id": "nm-3", "label": "Single name (mononym)", "sample": "Ask Sukarno to review the notes.", "term": "Sukarno" },
+        { "id": "nm-4", "label": "Honorific + name", "sample": "Forward this memo to Dr. Priya Nair.", "term": "Dr. Priya Nair" },
+        { "id": "nm-5", "label": "Honorific + hyphenated name", "sample": "Meet Prof. Sita Gurung-Thapa at noon.", "term": "Prof. Sita Gurung-Thapa" }
+      ]
+    }
+  ]
+}

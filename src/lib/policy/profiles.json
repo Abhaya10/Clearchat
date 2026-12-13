@@ -1,0 +1,77 @@
+[
+  {
+    "id": "gemini-consumer",
+    "name": "Profile A — Gemini Consumer",
+    "shortLabel": "Gemini Consumer",
+    "status": "documented-summary",
+    "statusBadge": "Documented Summary (2026-12-13)",
+    "sourceUrls": [
+      "https://support.google.com/gemini/answer/13594961",
+      "https://blog.google/innovation-and-ai/products/gemini-app/updated-controls"
+    ],
+    "accessedOn": "2026-12-13",
+    "humanReviewPossible": true,
+    "reviewedRetention": "Reviewed conversations may be retained for up to three years.",
+    "deletionRemovesReviewedCopies": "Deleting user activity does not necessarily remove copies already retained for human review.",
+    "historyOffRetention": "With activity/history disabled, conversations may still be retained for approximately two months under the stated policy update (Verify at source).",
+    "trainingControl": "Training controls are separate settings; current defaults or exact scope cannot be verified here — Verify at source.",
+    "accountDisconnectedBeforeReview": "Google describes disconnecting conversations from the user's account before human review.",
+    "publiclyShareable": false,
+    "consequenceHeadline": "A subset of conversations may be reviewed by human reviewers (including trained service-provider reviewers) and retained up to three years.",
+    "consequenceDetails": [
+      "Human review possible: A subset of prompts may be read by trained reviewers, disconnected from your account.",
+      "Retention after deletion: Deleting activity does not necessarily remove copies already selected for human review (up to 3 years).",
+      "History off: Even with activity disabled, temporary retention (~2 months) may still apply. Verify at source.",
+      "Separate training controls: Check current account settings directly. Verify at source."
+    ],
+    "notes": "Dated summary based on public documentation accessed 2026-12-13. Policies and defaults change frequently; Verify at source."
+  },
+  {
+    "id": "public-share-risk",
+    "name": "Profile B — Public Share Risk",
+    "shortLabel": "Public Share Risk",
+    "status": "illustrative",
+    "statusBadge": "Illustrative Risk Scenario",
+    "sourceUrls": [],
+    "accessedOn": "2026-12-13",
+    "humanReviewPossible": true,
+    "reviewedRetention": "Shared prompts may remain publicly visible in a social/discover feed unless removed.",
+    "deletionRemovesReviewedCopies": "Deleting a local chat or original prompt may not immediately remove cached, reposted, or indexed public copies.",
+    "historyOffRetention": "Even when private history is limited, an explicit Share action can expose content publicly. Verify at source.",
+    "trainingControl": "Publicly posted or shared prompts may be subject to broader platform reuse depending on provider terms. Verify at source.",
+    "accountDisconnectedBeforeReview": "Public feed posts may display or link to user profile identity if shared via a social account.",
+    "publiclyShareable": true,
+    "consequenceHeadline": "A Share action may publish this message to a public feed.",
+    "consequenceDetails": [
+      "A Share action may publish this message to a public feed.",
+      "Inspired by the reported Meta AI Discover feed case from June 2025.",
+      "This is an illustrative risk scenario and not a representation of every current Meta AI interaction.",
+      "High-risk personal, health, or financial details included in a prompt could become visible to others if shared."
+    ],
+    "notes": "Illustrative risk scenario inspired by the reported Meta AI Discover feed case (June 2025). Not a representation of every current Meta AI interaction."
+  },
+  {
+    "id": "private-by-design",
+    "name": "Profile C — Private by Design",
+    "shortLabel": "Private by Design",
+    "status": "hypothetical",
+    "statusBadge": "Hypothetical target, not a real provider",
+    "sourceUrls": [],
+    "accessedOn": "2026-12-13",
+    "humanReviewPossible": false,
+    "reviewedRetention": "No retention beyond the active session under this hypothetical design target.",
+    "deletionRemovesReviewedCopies": "No reviewed copies are created because human review is disabled in this hypothetical model.",
+    "historyOffRetention": "Session-only ephemeral processing; zero persistent server logs assumed.",
+    "trainingControl": "No model training on user prompts under any circumstance in this hypothetical target.",
+    "accountDisconnectedBeforeReview": "Not applicable — no human review pipeline exists in this hypothetical design.",
+    "publiclyShareable": false,
+    "consequenceHeadline": "Hypothetical target, not a real provider: no human review, no retention beyond the session, and no training.",
+    "consequenceDetails": [
+      "Hypothetical target, not a real provider.",
+      "Assumes no human review of submitted messages.",
+      "Assumes no retention beyond the active session and no model training.",
+      "Used in ClearChat as a reference baseline to contrast real-world retention and review trade-offs."
+    ],
+    "notes": "Hypothetical target, not a real provider. Represents an idealised privacy-by-design benchmark rather than an existing commercial service."
+  }
+]
